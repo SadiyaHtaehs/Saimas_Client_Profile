@@ -179,4 +179,27 @@ font-size: 14px;
 padding: 25px;
 }
 }
+ a:link {
+    color: #523914;
+    background-color: transparent;
+    text-decoration: none;
+  }
+
+  a:visited {
+    color: #4D340F;
+    background-color: transparent;
+    text-decoration: none;
+  }
+
+  a:hover {
+    color: #69440E;
+    background-color: transparent;
+    text-decoration: underline;
+  }
+
+  a:active {
+    color: #663F05;
+    background-color: transparent;
+    text-decoration: underline;
+  }
 
